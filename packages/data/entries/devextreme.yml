@@ -1,0 +1,20 @@
+slug: devextreme
+term: DevExtreme
+category: library
+summary: >-
+  DevExpress が提供する Angular / React / Vue / jQuery 向けの UI コンポーネント群。
+  データグリッド・ピボットテーブル・チャートなどを含む商用ライブラリ。
+homepage: https://github.com/DevExpress/DevExtreme
+en:
+  respelling: DEV-ek-STREEM
+  note: 開発元 DevExpress と同じ Dev に extreme を続けた綴り。
+ja:
+  - kana: デブエクストリーム
+    primary: true
+  - kana: デヴエクストリーム
+    note: Dev を「デヴ」と書く場合。読みは同じ。
+confidence: medium
+needsSource: true
+tags: [ui-components, javascript, frontend, devexpress]
+added: 2026-11-30
+updated: 2026-11-30

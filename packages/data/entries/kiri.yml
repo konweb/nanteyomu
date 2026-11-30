@@ -1,0 +1,19 @@
+slug: kiri
+term: Kiri
+category: infra
+summary: >-
+  macOS / Windows / Linux で動く軽量なコンテナランタイム。Docker Engine API を話すため
+  既存の docker コマンドや Compose がそのまま使える。
+homepage: https://github.com/libracoder/kiri
+en:
+  note: >-
+    README では「小さい」を意味するイボ語 ntakịrị に由来すると説明されている。
+    綴りがローマ字と同形だが日本語の語ではない。
+ja:
+  - kana: キリ
+    primary: true
+confidence: medium
+needsSource: true
+tags: [container, docker, runtime, kubernetes]
+added: 2026-11-30
+updated: 2026-11-30
