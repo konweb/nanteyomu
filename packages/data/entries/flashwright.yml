@@ -1,0 +1,24 @@
+slug: flashwright
+term: Flashwright
+aliases: [flashwright-test]
+category: cli
+summary: >-
+  Playwright 1.64.1 のフォークとして作られた E2E テストフレームワーク。
+  API とテストランナーは Playwright のままで、実行時間を短くすることを狙う。
+homepage: https://github.com/xcodebeast/flashwright
+en:
+  respelling: FLASH-rite
+  note: >-
+    flash と -wright（職人を表す接尾辞）の合成。Playwright と同じ -wright で、
+    light ではない。README とリポジトリページに読みの記述は見つからなかった。
+ja:
+  - kana: フラッシュライト
+    primary: true
+    note: >-
+      既収録の Playwright（プレイライト）と同じ -wright の読み。
+      カタカナにすると懐中電灯の flashlight と同じ表記になるが別語。
+confidence: medium
+needsSource: true
+tags: [testing, e2e, playwright, frontend, typescript]
+added: 2026-12-07
+updated: 2026-12-07

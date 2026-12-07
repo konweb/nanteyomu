@@ -1,0 +1,24 @@
+slug: artex
+term: ARTEX
+category: cli
+summary: >-
+  自分のサーバで動かす LLM 駆動のペネトレーションテスト基盤。
+  プランナーが目標を分解し、ワーカーが実際のツールを実行して、
+  見つかった問題を裏づけとなる通信とともに記録する。
+homepage: https://github.com/BaaRai/ARTEX
+en:
+  note: >-
+    すべて大文字で書かれるが、README は展開形を示していないため何の略かは不明。
+    読みの記述も README とリポジトリページに見つからなかった。綴りからの解釈のみ。
+ja:
+  - kana: アーテックス
+    primary: true
+  - kana: アルテックス
+    note: ar をアルと読んだ場合。
+  - kana: エーアールテックス
+    note: AR を 1 文字ずつ読んだ場合。
+confidence: low
+needsSource: true
+tags: [security, pentest, ai, agent, self-hosted]
+added: 2026-12-07
+updated: 2026-12-07
