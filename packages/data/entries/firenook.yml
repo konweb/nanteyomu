@@ -1,0 +1,24 @@
+slug: firenook
+term: Firenook
+category: cli
+summary: >-
+  Firebase Local Emulator Suite を置き換える Rust 製のローカルエミュレータ。
+  firebase.json とポートをそのまま使えて、Java を必要としない。
+homepage: https://github.com/firenook-dev/firenook
+en:
+  respelling: FIRE-nook
+  note: >-
+    fire と nook（隅、小部屋）の合成。Firebase の fire を受けた名前と読める。
+    README とリポジトリページに読みの記述は見つからなかった。
+ja:
+  - kana: ファイアヌック
+    primary: true
+  - kana: ファイアーヌック
+    note: fire を長音で伸ばして書く場合。
+  - kana: ファイヤーヌック
+    note: fire をヤで書く場合。
+confidence: medium
+needsSource: true
+tags: [firebase, emulator, rust, cli, testing]
+added: 2026-12-07
+updated: 2026-12-07

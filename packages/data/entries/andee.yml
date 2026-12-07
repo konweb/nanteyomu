@@ -1,0 +1,24 @@
+slug: andee
+term: Andee
+category: ai
+summary: >-
+  スマートフォンや Mac の上で動き、人と同じように手元のアプリを操作する AI エージェント。
+  連携機能や root を必要とせず、記憶とパスワードを端末の外に出さないことを掲げる。
+homepage: https://github.com/kuafuai/andee
+en:
+  respelling: AN-dee
+  note: >-
+    Andy と同じ音を -ee の綴りで書いたものと読める。
+    README とリポジトリページに読みの記述は見つからなかった。
+ja:
+  - kana: アンディー
+    primary: true
+  - kana: アンディ
+    note: 長音を書かない場合。
+  - kana: アンデー
+    note: dee をデーと読んだ場合。
+confidence: medium
+needsSource: true
+tags: [ai, agent, android, macos, open-source]
+added: 2026-12-07
+updated: 2026-12-07
