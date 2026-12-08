@@ -18,6 +18,6 @@
   },
   "devDependencies": {
     "satori": "^0.41.0",
-    "sharp": "^0.35.5"
+    "sharp": "^0.35.6"
   }
 }
