@@ -1,0 +1,23 @@
+slug: motty
+term: Motty
+aliases: [motty]
+category: cli
+summary: >-
+  ターミナル・SFTP パネル・ポートフォワード・リモートデスクトップ・AI アシスタントを
+  1つのウィンドウにまとめた Go 製のデスクトップ SSH クライアント。
+homepage: https://github.com/t8y2/motty
+en:
+  note: >-
+    読みは公式に明記されていない。公式の日本語 README でも「Motty」とラテン文字のまま書かれており、
+    カタカナは示されていない。
+ja:
+  - kana: モッティ
+    primary: true
+    note: 綴りを英語として読んだ場合。出典は未確認。
+  - kana: モティ
+    note: t を重ねずに読んだ場合。どちらが通るかは未確認。
+confidence: low
+needsSource: true
+tags: [ssh, sftp, terminal, go, desktop]
+added: 2026-12-14
+updated: 2026-12-14
