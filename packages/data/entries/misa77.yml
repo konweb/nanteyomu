@@ -1,0 +1,24 @@
+slug: misa77
+term: misa77
+category: format
+summary: >-
+  一度書いて何度も読む用途に向けた LZ 系の圧縮フォーマットと、その実装。
+  圧縮は遅いかわりに、同じ圧縮率の LZ4 や zstd より展開が速いことを狙う。
+homepage: https://github.com/welcome-to-the-sunny-side/misa77
+en:
+  note: >-
+    読みは公式に明記されていない。README は「LZ-based compressor」とだけ書いており、
+    名前の由来にも数字の読み方にも触れていない。
+ja:
+  - kana: ミサセブンティーセブン
+    primary: true
+    note: 77 を英語で読んだ場合。出典は未確認。
+  - kana: ミサナナナナ
+    note: 77 を数字1桁ずつ読んだ場合。
+  - kana: ミサナナジュウナナ
+    note: 77 を日本語で読んだ場合。
+confidence: low
+needsSource: true
+tags: [compression, codec, lz]
+added: 2026-12-14
+updated: 2026-12-14

@@ -1,0 +1,21 @@
+slug: cpui
+term: CPUI
+aliases: [cpui]
+category: framework
+summary: >-
+  Rust のデスクトップアプリ向けのネイティブ UI フレームワーク。GPU を使わず CPU だけで描画し、
+  イミディエイトモードで画面を組む。
+homepage: https://github.com/DEEIX-AI/cpui
+en:
+  note: >-
+    読みは公式に明記されていない。README は「rendered on the CPU」と書いており、
+    CPU と UI を合わせた名前と読める。
+ja:
+  - kana: シーピーユーアイ
+    primary: true
+    note: CPU と UI を続けて読んだ場合。出典は未確認。
+confidence: medium
+needsSource: true
+tags: [rust, gui, desktop, immediate-mode]
+added: 2026-12-14
+updated: 2026-12-14

@@ -1,0 +1,25 @@
+slug: treg
+term: Treg
+aliases: [treg]
+category: service
+summary: >-
+  エージェント向けのツールを1つのベース URL とトークンでまとめて呼べるようにするカタログサービス。
+  モデルを束ねる OpenRouter の、ツール版にあたる位置づけを自称している。
+homepage: https://github.com/superdesigndev/treg
+en:
+  note: >-
+    読みは公式に明記されていない。README では見出しもコマンド名も「treg」と綴られるだけで、
+    読み下しは書かれていない。
+ja:
+  - kana: トレグ
+    primary: true
+    note: 綴りを1語として読んだ場合。出典は未確認。
+  - kana: ティーレグ
+    note: T と reg に分けて読んだ場合。免疫学の Treg（制御性 T 細胞）はこちらで読まれる。
+  - kana: ティーアールイージー
+    note: アルファベットを1文字ずつ読む場合。
+confidence: low
+needsSource: true
+tags: [ai-agents, tools, api, proxy]
+added: 2026-12-14
+updated: 2026-12-14
