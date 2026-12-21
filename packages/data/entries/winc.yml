@@ -1,0 +1,21 @@
+slug: winc
+term: Winc
+category: cli
+summary: Rust と自前の UI ツールキット CPUI で作られたデスクトップエディタ。起動の速さと、大きなファイルを開いても軽いことを売りにしている。
+homepage: https://github.com/DEEIX-AI/Winc
+en:
+  ipa: /wɪŋk/
+  respelling: wink
+ja:
+  - kana: ウィンク
+    primary: true
+confidence: high
+sources:
+  - url: https://github.com/DEEIX-AI/Winc
+    title: 'DEEIX-AI/Winc: A lighter, faster, more comfortable desktop editor.'
+    kind: official
+    quote: >-
+      Winc is pronounced /wɪŋk/, like *wink*.
+tags: [editor, rust, desktop]
+added: 2026-12-21
+updated: 2026-12-21

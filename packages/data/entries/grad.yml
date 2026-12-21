@@ -1,0 +1,19 @@
+slug: grad
+term: Grad
+category: ai
+summary: 本番のトレースから用途特化の小さなモデルを作る、Gradiated のオープンソースな事後学習スタック。学習・評価・デプロイまでを CLI と SDK で扱う。
+homepage: https://github.com/Gradiated/grad
+en:
+  note: >-
+    公式 README もドキュメントも読み方に触れていない。英語の graduate / gradient の
+    短縮形と同じく /ɡræd/ と読む前提で解釈しているが、裏は取れていない。
+ja:
+  - kana: グラッド
+    primary: true
+  - kana: グラード
+    note: 長音で伸ばして読んだもの。
+confidence: low
+needsSource: true
+tags: [post-training, fine-tuning, llm]
+added: 2026-12-21
+updated: 2026-12-21
