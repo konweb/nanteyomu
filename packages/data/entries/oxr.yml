@@ -1,0 +1,19 @@
+slug: oxr
+term: OXR
+category: ai
+expansion: Optical Everything Recognition
+summary: SoMark が公開した 1.3B パラメータの文書解析モデル。PDF や文書画像を、レイアウト座標つきの Markdown / JSON に変換する。
+homepage: https://github.com/SoMarkAI/OXR
+en:
+  respelling: O-X-R
+  note: >-
+    公式 README と FAQ は "Optical Everything Recognition" という展開を示しているが、
+    読み方そのものには触れていない。頭字語として1文字ずつ読む前提で respelling を置いた。
+ja:
+  - kana: オーエックスアール
+    primary: true
+confidence: medium
+needsSource: true
+tags: [ocr, document-parsing, model]
+added: 2026-12-21
+updated: 2026-12-21

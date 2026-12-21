@@ -1,0 +1,18 @@
+slug: amda
+term: AMDA
+category: infra
+summary: ROCm も nvcc も使わずに、無改変の CUDA バイナリを AMD GPU で動かす Rust 製の GPU ランタイム兼コンパイラ。
+homepage: https://github.com/cleett/amda
+en:
+  note: >-
+    公式 README は名前の由来にも読み方にも触れていない。AMD を含む綴りからの解釈しかない。
+ja:
+  - kana: アムダ
+    primary: true
+  - kana: エーエムディーエー
+    note: AMD を「エーエムディー」と読む流儀に寄せたもの。
+confidence: low
+needsSource: true
+tags: [gpu, cuda, amd, rust]
+added: 2026-12-21
+updated: 2026-12-21
