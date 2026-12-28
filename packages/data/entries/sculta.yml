@@ -1,0 +1,23 @@
+slug: sculta
+term: Sculta
+aliases: [sculta-3d]
+category: cli
+summary: >-
+  AI エージェント向けの純 Rust 製 3D モデリングエンジン。
+  headless Blender の代わりになる単一バイナリで、B-rep モデリングと CLI と MCP サーバーを備える。
+homepage: https://github.com/wrong-nebula/sculta
+en:
+  respelling: SKUL-tuh
+  note: >-
+    リポジトリに読みの記載は見つからなかった。
+    英語の sculpt（彫刻する）と同じ語根に見える綴り。
+ja:
+  - kana: スカルタ
+    primary: true
+  - kana: スクルタ
+    note: 綴りをラテン語風に読んだ場合。
+confidence: low
+needsSource: true
+tags: [3d, rust, ai-agents, mcp, cli]
+added: 2026-12-28
+updated: 2026-12-28
