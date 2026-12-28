@@ -1,0 +1,23 @@
+slug: inferrax
+term: Inferrax
+aliases: [Inferrex]
+category: ai
+summary: >-
+  Apple Silicon 向けに Rust と Metal で書かれた LLM の推論・配信エンジン。
+  95B の MoE モデルを約 23 GiB のメモリで動かし、OpenAI 互換と Anthropic 互換の HTTP サーバーを備える。
+homepage: https://github.com/erfanzar/inferrax
+en:
+  respelling: in-FER-ax
+  note: >-
+    リポジトリに読みの記載は見つからなかった。
+    infer（推論する）に -rax を付けた綴りに見える。
+ja:
+  - kana: インフェラックス
+    primary: true
+  - kana: インファーラックス
+    note: infer を「インファー」と読んだ場合。
+confidence: low
+needsSource: true
+tags: [ai, llm, inference, rust, apple-silicon, metal]
+added: 2026-12-28
+updated: 2026-12-28
